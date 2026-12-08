@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/0001-two-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/0486-predict-the-winner) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/0001-two-sum) |
 | [1096-brace-expansion-ii](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1386-cinema-seat-allocation) |
