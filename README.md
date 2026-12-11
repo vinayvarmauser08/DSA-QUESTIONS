@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3983-subsequence-after-one-replacement](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+| [3983-subsequence-after-one-replacement](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
