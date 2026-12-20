@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2029-stone-game-ix](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2104-sum-of-subarray-ranges) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2301-match-substring-after-replacement](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Greedy
 |  |
@@ -369,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/1081-smallest-subsequence-of-distinct-characters) |
+| [2104-sum-of-subarray-ranges](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Matrix
 |  |
