@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3871-count-commas-in-range-ii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -333,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/vinayvarmauser08/DSA-QUESTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
